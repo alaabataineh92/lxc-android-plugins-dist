@@ -38,6 +38,24 @@
       "size": 2050881
     },
     {
+      "id": "com.alaabataineh92.lxcplugin.themeviolet",
+      "name": "Midnight Violet theme",
+      "version": "1.0.0",
+      "description": "Re-skins the app with a violet-on-ink color theme.",
+      "author": "alaabataineh92",
+      "minApi": "1.0.0",
+      "minHostVersionCode": 23,
+      "capabilities": [
+        "theme.pack"
+      ],
+      "abis": [],
+      "entryClass": "com.alaabataineh92.lxcplugin.themeviolet.ThemeVioletPlugin",
+      "file": "dist/com.alaabataineh92.lxcplugin.themeviolet-1.0.0.apk",
+      "signature": "dist/com.alaabataineh92.lxcplugin.themeviolet-1.0.0.apk.sig",
+      "sha256": "8d418a5bee0a3b75aa04020ac815f87562034be55259c1b2a4bcaea9e66f7ac5",
+      "size": 2066869
+    },
+    {
       "id": "com.alaabataineh92.lxcplugin.voidpackages",
       "name": "Void packages (xbps)",
       "version": "1.0.0",
