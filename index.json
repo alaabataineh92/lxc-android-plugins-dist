@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "com.alaabataineh92.lxcplugin.extrakeys",
+      "name": "Vim extra keys",
+      "version": "1.0.0",
+      "description": "Adds a Vim-oriented extra-keys row to the desktop keyboard.",
+      "author": "alaabataineh92",
+      "minApi": "1.0.0",
+      "minHostVersionCode": 23,
+      "capabilities": [
+        "keyboard.extraKeys"
+      ],
+      "abis": [],
+      "entryClass": "com.alaabataineh92.lxcplugin.extrakeys.ExtraKeysPlugin",
+      "file": "dist/com.alaabataineh92.lxcplugin.extrakeys-1.0.0.apk",
+      "signature": "dist/com.alaabataineh92.lxcplugin.extrakeys-1.0.0.apk.sig",
+      "sha256": "63d4fd1ba98c726f339009e154543a144b60a04188eb3ed9e3ead6389f8c0dc8",
+      "size": 2050813
+    },
+    {
+      "id": "com.alaabataineh92.lxcplugin.keyboardlayouts",
+      "name": "Workman keyboard layout",
+      "version": "1.0.0",
+      "description": "Adds the Workman layout to the desktop keyboard.",
+      "author": "alaabataineh92",
+      "minApi": "1.0.0",
+      "minHostVersionCode": 23,
+      "capabilities": [
+        "keyboard.layouts"
+      ],
+      "abis": [],
+      "entryClass": "com.alaabataineh92.lxcplugin.keyboardlayouts.KeyboardLayoutsPlugin",
+      "file": "dist/com.alaabataineh92.lxcplugin.keyboardlayouts-1.0.0.apk",
+      "signature": "dist/com.alaabataineh92.lxcplugin.keyboardlayouts-1.0.0.apk.sig",
+      "sha256": "52c58d75192e0688376a56e6077752ce0cf0d5ba489afb433426acf606f46603",
+      "size": 2050881
+    }
+  ]
+}
