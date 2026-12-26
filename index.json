@@ -36,6 +36,24 @@
       "signature": "dist/com.alaabataineh92.lxcplugin.keyboardlayouts-1.0.0.apk.sig",
       "sha256": "52c58d75192e0688376a56e6077752ce0cf0d5ba489afb433426acf606f46603",
       "size": 2050881
+    },
+    {
+      "id": "com.alaabataineh92.lxcplugin.voidpackages",
+      "name": "Void packages (xbps)",
+      "version": "1.0.0",
+      "description": "Adds Void Linux (xbps) package management for container guests.",
+      "author": "alaabataineh92",
+      "minApi": "1.0.0",
+      "minHostVersionCode": 23,
+      "capabilities": [
+        "packages.families"
+      ],
+      "abis": [],
+      "entryClass": "com.alaabataineh92.lxcplugin.voidpackages.VoidPackagesPlugin",
+      "file": "dist/com.alaabataineh92.lxcplugin.voidpackages-1.0.0.apk",
+      "signature": "dist/com.alaabataineh92.lxcplugin.voidpackages-1.0.0.apk.sig",
+      "sha256": "b45f44e0fc85d29f875e9fb17e3ba15f2fdf6d21e9b968a9cf9530100d6dadd7",
+      "size": 2065557
     }
   ]
 }
