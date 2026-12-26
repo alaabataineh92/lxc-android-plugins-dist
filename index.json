@@ -16,8 +16,8 @@
       "entryClass": "com.alaabataineh92.lxcplugin.extrakeys.ExtraKeysPlugin",
       "file": "dist/com.alaabataineh92.lxcplugin.extrakeys-1.0.0.apk",
       "signature": "dist/com.alaabataineh92.lxcplugin.extrakeys-1.0.0.apk.sig",
-      "sha256": "63d4fd1ba98c726f339009e154543a144b60a04188eb3ed9e3ead6389f8c0dc8",
-      "size": 2050813
+      "sha256": "b8e90f9b0e7bd61e6d91be3f9df5a1d94db5bdf820196e901d702a4011cf3868",
+      "size": 2059401
     },
     {
       "id": "com.alaabataineh92.lxcplugin.keyboardlayouts",
