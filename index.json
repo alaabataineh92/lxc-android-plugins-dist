@@ -105,12 +105,15 @@
       "minApi": "1.0.0",
       "minHostVersionCode": 23,
       "capabilities": [],
+      "requires": [],
+      "requiresRoot": false,
+      "permissions": [],
       "abis": [],
       "entryClass": "com.alaabataineh92.lxcplugin.terminal.TerminalPlugin",
       "file": "dist/com.alaabataineh92.lxcplugin.terminal-1.0.0.apk",
       "signature": "dist/com.alaabataineh92.lxcplugin.terminal-1.0.0.apk.sig",
-      "sha256": "d2ab8e6b811ce889f1a416255610e70b935380e38b0e2bc7534c025d28550285",
-      "size": 9949947
+      "sha256": "33fe379c307effa0607bb1b42ffb08a3affc92f30e4a88e07d60d5f316e52ba8",
+      "size": 10063915
     },
     {
       "id": "com.alaabataineh92.lxcplugin.themeviolet",
