@@ -17,8 +17,8 @@
       "entryClass": "com.alaabataineh92.lxcplugin.displayviewer.DisplayViewerPlugin",
       "file": "dist/com.alaabataineh92.lxcplugin.displayviewer-1.0.0.apk",
       "signature": "dist/com.alaabataineh92.lxcplugin.displayviewer-1.0.0.apk.sig",
-      "sha256": "ae9af9ddbb3c17f609377eb2c033a26d6bae7959e6d7331ffb7f722a44491a34",
-      "size": 10782329
+      "sha256": "cfb2d9f99ca333413335bcb0b93959c0222a2e812b9f5491af32de133e007e8d",
+      "size": 10853321
     },
     {
       "id": "com.alaabataineh92.lxcplugin.extrakeys",
@@ -31,12 +31,15 @@
       "capabilities": [
         "keyboard.extraKeys"
       ],
+      "requires": [],
+      "requiresRoot": false,
+      "permissions": [],
       "abis": [],
       "entryClass": "com.alaabataineh92.lxcplugin.extrakeys.ExtraKeysPlugin",
       "file": "dist/com.alaabataineh92.lxcplugin.extrakeys-1.0.0.apk",
       "signature": "dist/com.alaabataineh92.lxcplugin.extrakeys-1.0.0.apk.sig",
-      "sha256": "b8e90f9b0e7bd61e6d91be3f9df5a1d94db5bdf820196e901d702a4011cf3868",
-      "size": 2059401
+      "sha256": "2c730455c497e207c4be971979a192ad951f6925ce061a2ebc53b0ef4157cc15",
+      "size": 4734164
     },
     {
       "id": "com.alaabataineh92.lxcplugin.keyboard",
@@ -90,8 +93,8 @@
       "entryClass": "com.alaabataineh92.lxcplugin.lxcengine.LxcEnginePlugin",
       "file": "dist/com.alaabataineh92.lxcplugin.lxcengine-1.0.0.apk",
       "signature": "dist/com.alaabataineh92.lxcplugin.lxcengine-1.0.0.apk.sig",
-      "sha256": "887f76816689b593016cdf871ea9ba400824b7f184ca4a2cd01490a1e6083035",
-      "size": 7658663
+      "sha256": "8511cdb58fe3091c44c32ee6b2266d1c44ef47a717f56fb84bf1a44e5cbf9ffa",
+      "size": 7684723
     },
     {
       "id": "com.alaabataineh92.lxcplugin.terminal",
