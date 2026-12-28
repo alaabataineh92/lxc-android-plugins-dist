@@ -97,6 +97,27 @@
       "size": 7684723
     },
     {
+      "id": "com.alaabataineh92.lxcplugin.prootengine",
+      "name": "proot engine",
+      "version": "1.0.0",
+      "description": "Provides the rootless proot container runtime (proot-sdk over a prepared rootfs). Works without root.",
+      "author": "alaabataineh92",
+      "minApi": "1.0.0",
+      "minHostVersionCode": 23,
+      "capabilities": [
+        "runtime.provider"
+      ],
+      "requires": [],
+      "requiresRoot": false,
+      "permissions": [],
+      "abis": [],
+      "entryClass": "com.alaabataineh92.lxcplugin.prootengine.ProotEnginePlugin",
+      "file": "dist/com.alaabataineh92.lxcplugin.prootengine-1.0.0.apk",
+      "signature": "dist/com.alaabataineh92.lxcplugin.prootengine-1.0.0.apk.sig",
+      "sha256": "5f449a67595dbab9829d537037332bd83edb0ee06c06bc40a162a34819c9a1e9",
+      "size": 6277021
+    },
+    {
       "id": "com.alaabataineh92.lxcplugin.terminal",
       "name": "Terminal widget",
       "version": "1.0.0",
