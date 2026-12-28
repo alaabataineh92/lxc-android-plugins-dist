@@ -2,6 +2,25 @@
   "version": 1,
   "plugins": [
     {
+      "id": "com.alaabataineh92.lxcplugin.displayviewer",
+      "name": "Display viewer (X11/VNC)",
+      "version": "1.0.0",
+      "description": "Provides the X11 and VNC desktop views plus the software keyboard through the plugin system, for any host application.",
+      "author": "alaabataineh92",
+      "minApi": "1.0.0",
+      "minHostVersionCode": 23,
+      "capabilities": [],
+      "requires": [],
+      "requiresRoot": false,
+      "permissions": [],
+      "abis": [],
+      "entryClass": "com.alaabataineh92.lxcplugin.displayviewer.DisplayViewerPlugin",
+      "file": "dist/com.alaabataineh92.lxcplugin.displayviewer-1.0.0.apk",
+      "signature": "dist/com.alaabataineh92.lxcplugin.displayviewer-1.0.0.apk.sig",
+      "sha256": "ae9af9ddbb3c17f609377eb2c033a26d6bae7959e6d7331ffb7f722a44491a34",
+      "size": 10782329
+    },
+    {
       "id": "com.alaabataineh92.lxcplugin.extrakeys",
       "name": "Vim extra keys",
       "version": "1.0.0",
