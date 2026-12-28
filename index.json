@@ -54,6 +54,27 @@
       "size": 2050881
     },
     {
+      "id": "com.alaabataineh92.lxcplugin.lxcengine",
+      "name": "LXC engine",
+      "version": "1.0.0",
+      "description": "Provides the LXC container runtime (lxca-sdk) to the host. Needs root.",
+      "author": "alaabataineh92",
+      "minApi": "1.0.0",
+      "minHostVersionCode": 23,
+      "capabilities": [
+        "runtime.provider"
+      ],
+      "requires": [],
+      "requiresRoot": true,
+      "permissions": [],
+      "abis": [],
+      "entryClass": "com.alaabataineh92.lxcplugin.lxcengine.LxcEnginePlugin",
+      "file": "dist/com.alaabataineh92.lxcplugin.lxcengine-1.0.0.apk",
+      "signature": "dist/com.alaabataineh92.lxcplugin.lxcengine-1.0.0.apk.sig",
+      "sha256": "887f76816689b593016cdf871ea9ba400824b7f184ca4a2cd01490a1e6083035",
+      "size": 7658663
+    },
+    {
       "id": "com.alaabataineh92.lxcplugin.terminal",
       "name": "Terminal widget",
       "version": "1.0.0",
@@ -96,12 +117,15 @@
       "minApi": "1.0.0",
       "minHostVersionCode": 23,
       "capabilities": [],
+      "requires": [],
+      "requiresRoot": false,
+      "permissions": [],
       "abis": [],
       "entryClass": "com.alaabataineh92.lxcplugin.vncview.VncViewPlugin",
       "file": "dist/com.alaabataineh92.lxcplugin.vncview-1.0.0.apk",
       "signature": "dist/com.alaabataineh92.lxcplugin.vncview-1.0.0.apk.sig",
-      "sha256": "e4c3aa43518899b6c886a2571c60efd5f87313189d7371aac0ec1e5c5b912353",
-      "size": 2160513
+      "sha256": "7b053ae61f08e5ca23612d2f46cd14b4893f397226af47170f9db8ee6f980b0a",
+      "size": 4810288
     },
     {
       "id": "com.alaabataineh92.lxcplugin.voidpackages",
