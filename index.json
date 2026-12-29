@@ -93,8 +93,8 @@
       "entryClass": "com.alaabataineh92.lxcplugin.lxcengine.LxcEnginePlugin",
       "file": "dist/com.alaabataineh92.lxcplugin.lxcengine-1.0.0.apk",
       "signature": "dist/com.alaabataineh92.lxcplugin.lxcengine-1.0.0.apk.sig",
-      "sha256": "f748e9dbe60b1e8168d90da388c00e4f70ce45ce65b6c258a6b1ce9be0ede991",
-      "size": 7709827
+      "sha256": "8b1dadc23322ad69a7731b060ee55d0f68dff24a12e0b730fb42c76d5beb22bf",
+      "size": 7720307
     },
     {
       "id": "com.alaabataineh92.lxcplugin.prootengine",
@@ -114,7 +114,7 @@
       "entryClass": "com.alaabataineh92.lxcplugin.prootengine.ProotEnginePlugin",
       "file": "dist/com.alaabataineh92.lxcplugin.prootengine-1.0.0.apk",
       "signature": "dist/com.alaabataineh92.lxcplugin.prootengine-1.0.0.apk.sig",
-      "sha256": "de4a8409460e74704c9f23254acd525a9df5cad5ca5c15bcf9edbab9632e4ca6",
+      "sha256": "3a74ab3960ab0bc147fcb9f230d59680aa4e60251bb876a4b76501fbdbf1e751",
       "size": 6376501
     },
     {
