@@ -114,8 +114,8 @@
       "entryClass": "com.alaabataineh92.lxcplugin.prootengine.ProotEnginePlugin",
       "file": "dist/com.alaabataineh92.lxcplugin.prootengine-1.0.0.apk",
       "signature": "dist/com.alaabataineh92.lxcplugin.prootengine-1.0.0.apk.sig",
-      "sha256": "5f449a67595dbab9829d537037332bd83edb0ee06c06bc40a162a34819c9a1e9",
-      "size": 6277021
+      "sha256": "6511934e940305710aaac69560fdbd3ff5da06118c3c873c2a5cf815168efdba",
+      "size": 6293405
     },
     {
       "id": "com.alaabataineh92.lxcplugin.terminal",
