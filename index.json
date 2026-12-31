@@ -176,8 +176,8 @@
       "entryClass": "com.alaabataineh92.lxcplugin.secbootengine.SecbootEnginePlugin",
       "file": "dist/com.alaabataineh92.lxcplugin.secbootengine-1.0.0.apk",
       "signature": "dist/com.alaabataineh92.lxcplugin.secbootengine-1.0.0.apk.sig",
-      "sha256": "d08fbb1a1c8001c3246ff789ae9f250ba237014b5b27f607e4d1bd03af99a22f",
-      "size": 5005841
+      "sha256": "ffcdc9fe22d6fad01675a3948266fb6d16a4e56ed355e89cd9927fc6e199e984",
+      "size": 5005905
     },
     {
       "id": "com.alaabataineh92.lxcplugin.terminal",
