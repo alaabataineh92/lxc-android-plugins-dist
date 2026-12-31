@@ -154,6 +154,32 @@
       "size": 6397617
     },
     {
+      "id": "com.alaabataineh92.lxcplugin.secbootengine",
+      "name": "secboot engine",
+      "version": "1.0.0",
+      "description": "Provides the secboot container runtime (seccomp-supervised native Linux guests over a prepared rootfs). Works without root.",
+      "author": "alaabataineh92",
+      "minApi": "1.0.0",
+      "minHostVersionCode": 23,
+      "capabilities": [
+        "runtime.provider"
+      ],
+      "requires": [],
+      "requiresRoot": false,
+      "permissions": [],
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64",
+        "x86"
+      ],
+      "entryClass": "com.alaabataineh92.lxcplugin.secbootengine.SecbootEnginePlugin",
+      "file": "dist/com.alaabataineh92.lxcplugin.secbootengine-1.0.0.apk",
+      "signature": "dist/com.alaabataineh92.lxcplugin.secbootengine-1.0.0.apk.sig",
+      "sha256": "06f73d22d59c7240e3bab0c2b039ec8444ce5f78a973f8ac414979a5874a5a1e",
+      "size": 5005049
+    },
+    {
       "id": "com.alaabataineh92.lxcplugin.terminal",
       "name": "Terminal widget",
       "version": "1.0.0",
